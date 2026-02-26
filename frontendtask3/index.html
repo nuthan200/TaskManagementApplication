@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Jira  Task Board</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header>
+    <h1>Mini Jira  Task Board</h1>
+    <p id="dashboard"></p>
+  </header>
+
+  <section class="add-task">
+    <form id="form">
+      <input 
+        type="text" 
+        id="title" 
+        placeholder="Enter task title" 
+        required 
+      />
+      <button type="submit">Add Task</button>
+    </form>
+  </section>
+
+  <main class="board">
+
+    
+    <div class="col" data-status="TODO">
+      <h3>To Do</h3>
+      <div id="TODO" class="list"></div>
+    </div>
+
+    <div class="col" data-status="IN_PROGRESS">
+      <h3>In Progress</h3>
+      <div id="IN_PROGRESS" class="list"></div>
+    </div>
+
+    <div class="col" data-status="DONE">
+      <h3>Done</h3>
+      <div id="DONE" class="list"></div>
+    </div>
+
+  </main>
+
+ 
+
+ 
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Edit Task</h3>
+      <input type="text" id="editTitle" />
+      <div class="modal-actions">
+        <button id="saveBtn">Save</button>
+        <button type="button" onclick="closeModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
